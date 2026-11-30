@@ -1,5 +1,6 @@
-# Generated UTC 2026-11-29T22:58:33.676669+00:00
+# Generated UTC 2026-11-30T04:03:33.428774+00:00
 DOMAIN,21mvlvyy.free.tryportwarp.cc
+DOMAIN,22coccolith.website
 DOMAIN,22cordycepscloud.com
 DOMAIN,22holmentrix.website
 DOMAIN,22kezantoria.website
@@ -182,6 +183,7 @@ DOMAIN,idc.dtdcloud.com
 DOMAIN,idn46.org
 DOMAIN,idx68.org
 DOMAIN,ih.babe818.org
+DOMAIN,impala2-city.club
 DOMAIN,indpp.net
 DOMAIN,init.elm-play.today
 DOMAIN,instance-vjqhlx-relay.screenconnect.com
@@ -195,6 +197,7 @@ DOMAIN,jc.axsiata4d.com
 DOMAIN,ji.asyik33.org
 DOMAIN,joefilters.com
 DOMAIN,john-jones.club
+DOMAIN,jp113.net
 DOMAIN,k.hino9.net
 DOMAIN,k.hkb7.org
 DOMAIN,k.idx68.org
@@ -210,6 +213,8 @@ DOMAIN,ks.ataraitoto.org
 DOMAIN,kudokoshi.cfd
 DOMAIN,kzdaw.com
 DOMAIN,l.hlo88.org
+DOMAIN,l.jp113.net
+DOMAIN,l0.badar99.org
 DOMAIN,l7.atom80.org
 DOMAIN,l70ett.51eim.net
 DOMAIN,lb.atom80.org
@@ -231,7 +236,6 @@ DOMAIN,m9y.asianwins.com
 DOMAIN,marblelink.cfd
 DOMAIN,meta.oneweave.work
 DOMAIN,mg.auto6slot.org
-DOMAIN,mo.asiakasino.org
 DOMAIN,mukkik.forum
 DOMAIN,musko9861-30543.portmap.host
 DOMAIN,mvss3t5u4osxamyl4buxthr3cop6ckc3h7m4gakklixmfydtn3klwdyd.onion
@@ -395,6 +399,7 @@ DOMAIN,rz.azzawin.org
 DOMAIN,s.ho108.org
 DOMAIN,s.hri88.org
 DOMAIN,s.idn46.org
+DOMAIN,s.jp113.net
 DOMAIN,s0.autospin87.org
 DOMAIN,satdevinfo.org
 DOMAIN,sc.ayukjp88.org
@@ -473,7 +478,6 @@ DOMAIN,weraters.xyz
 DOMAIN,wizardexpensive.com
 DOMAIN,wj3zzsij5cojh3lg4r7uadchcrspb573xt7c3yops47vldgie7v2lcid.onion
 DOMAIN,wk.asyik33.org
-DOMAIN,wl.asiakasino.org
 DOMAIN,wnspp-37-39-98-110.run.pinggy-free.link
 DOMAIN,worker-health.buzz
 DOMAIN,worker-metrics.shop
@@ -489,6 +493,7 @@ DOMAIN,x.hri88.org
 DOMAIN,x.idn46.org
 DOMAIN,x3.atlas198.net
 DOMAIN,x4.badai776.org
+DOMAIN,x6.badar99.org
 DOMAIN,x9.hkb7.org
 DOMAIN,xa.atom80.org
 DOMAIN,xad.asdselot.org
@@ -525,7 +530,6 @@ IP-CIDR,101.200.72.6/32,no-resolve
 IP-CIDR,101.201.211.110/32,no-resolve
 IP-CIDR,101.201.236.175/32,no-resolve
 IP-CIDR,101.32.19.111/32,no-resolve
-IP-CIDR,101.33.243.245/32,no-resolve
 IP-CIDR,101.33.73.63/32,no-resolve
 IP-CIDR,101.33.77.181/32,no-resolve
 IP-CIDR,101.35.123.117/32,no-resolve
@@ -703,6 +707,7 @@ IP-CIDR,152.32.131.128/32,no-resolve
 IP-CIDR,153.75.81.184/32,no-resolve
 IP-CIDR,154.215.14.154/32,no-resolve
 IP-CIDR,154.219.105.138/32,no-resolve
+IP-CIDR,154.8.235.121/32,no-resolve
 IP-CIDR,156.225.21.174/32,no-resolve
 IP-CIDR,156.228.4.157/32,no-resolve
 IP-CIDR,157.245.11.114/32,no-resolve
@@ -718,7 +723,6 @@ IP-CIDR,161.120.215.184/32,no-resolve
 IP-CIDR,161.120.216.156/32,no-resolve
 IP-CIDR,161.120.218.163/32,no-resolve
 IP-CIDR,161.248.32.53/32,no-resolve
-IP-CIDR,161.248.32.65/32,no-resolve
 IP-CIDR,162.14.210.164/32,no-resolve
 IP-CIDR,162.35.98.36/32,no-resolve
 IP-CIDR,162.55.55.194/32,no-resolve
@@ -1018,7 +1022,6 @@ IP-CIDR,45.56.115.75/32,no-resolve
 IP-CIDR,45.61.144.206/32,no-resolve
 IP-CIDR,45.61.157.160/32,no-resolve
 IP-CIDR,45.61.161.207/32,no-resolve
-IP-CIDR,45.61.62.74/32,no-resolve
 IP-CIDR,45.66.158.15/32,no-resolve
 IP-CIDR,45.76.166.245/32,no-resolve
 IP-CIDR,45.77.221.236/32,no-resolve
@@ -1039,6 +1042,7 @@ IP-CIDR,47.123.2.19/32,no-resolve
 IP-CIDR,47.243.48.71/32,no-resolve
 IP-CIDR,47.250.220.194/32,no-resolve
 IP-CIDR,47.80.26.193/32,no-resolve
+IP-CIDR,47.82.65.154/32,no-resolve
 IP-CIDR,47.92.149.211/32,no-resolve
 IP-CIDR,47.93.198.64/32,no-resolve
 IP-CIDR,47.95.159.107/32,no-resolve
