@@ -1,4 +1,4 @@
-# Generated UTC 2026-12-05T20:47:05.546065+00:00
+# Generated UTC 2026-12-06T02:01:48.621068+00:00
 DOMAIN,1.b95541987.workers.dev
 DOMAIN,22coccolith.website
 DOMAIN,22cordycepscloud.com
@@ -30,6 +30,7 @@ DOMAIN,b.jot4d.org
 DOMAIN,b.jp113.net
 DOMAIN,b.jp69.net
 DOMAIN,b.kb200.org
+DOMAIN,b.kli08.com
 DOMAIN,badar99.org
 DOMAIN,bahlil.org
 DOMAIN,bahlil99.org
@@ -321,7 +322,6 @@ DOMAIN,i01.banteng32.org
 DOMAIN,i4.bandi4d.org
 DOMAIN,ibt44.net
 DOMAIN,ich.baja787.org
-DOMAIN,idx68.org
 DOMAIN,ij.banteng238.com
 DOMAIN,impala2-city.club
 DOMAIN,incbacg6bfwtrlzwdbqc55gsfl763s3twdtwhp27dzuik6s6rwdcityd.onion
@@ -361,6 +361,7 @@ DOMAIN,kda77.org
 DOMAIN,kidscollage128.live
 DOMAIN,kinesis.korakanokorganic.com
 DOMAIN,kl018.com
+DOMAIN,kli08.com
 DOMAIN,km.bandar699.org
 DOMAIN,kt.baraka4drtp.org
 DOMAIN,l.banteng879.org
@@ -386,9 +387,9 @@ DOMAIN,lo.kb20.org
 DOMAIN,lv.baja787.org
 DOMAIN,lx.banteng238.com
 DOMAIN,m.bapakjp.org
-DOMAIN,m.idx68.org
 DOMAIN,m.jasminbet706.com
 DOMAIN,m.jot4d.org
+DOMAIN,m.kl018.com
 DOMAIN,m.nerobet188.com
 DOMAIN,m.perabet921.com
 DOMAIN,m.sekabet612.com
@@ -475,15 +476,16 @@ DOMAIN,qhn.bahlil99.org
 DOMAIN,qrf.bapaspin.org
 DOMAIN,qulal.homes
 DOMAIN,qv2p6euv2nni4y7omticn6tnxkgavas5xqmbt4yjmsvov5ooytyd2ead.onion
-DOMAIN,qw.badai776.org
 DOMAIN,qw.bali998.org
 DOMAIN,r.bali998.org
 DOMAIN,r.bandarbo2.org
 DOMAIN,r2x.baja787.org
 DOMAIN,radiolaria.website
 DOMAIN,rankshift.cfd
+DOMAIN,rb.baraka4drtp.org
 DOMAIN,rc.badar99.org
 DOMAIN,rc.balamanjur.org
+DOMAIN,realsus.net
 DOMAIN,refund-nts-hometax.wuaze.com
 DOMAIN,registry.grove-canvas.work
 DOMAIN,relay.green-brierry.top
@@ -688,6 +690,7 @@ IP-CIDR,115.120.243.33/32,no-resolve
 IP-CIDR,115.89.98.94/32,no-resolve
 IP-CIDR,116.6.118.90/32,no-resolve
 IP-CIDR,117.72.220.70/32,no-resolve
+IP-CIDR,117.72.99.19/32,no-resolve
 IP-CIDR,118.107.19.46/32,no-resolve
 IP-CIDR,118.145.234.216/32,no-resolve
 IP-CIDR,118.178.231.189/32,no-resolve
@@ -856,6 +859,7 @@ IP-CIDR,173.211.106.139/32,no-resolve
 IP-CIDR,173.234.14.172/32,no-resolve
 IP-CIDR,173.249.206.44/32,no-resolve
 IP-CIDR,175.100.42.26/32,no-resolve
+IP-CIDR,175.27.226.158/32,no-resolve
 IP-CIDR,175.27.241.179/32,no-resolve
 IP-CIDR,178.128.119.134/32,no-resolve
 IP-CIDR,178.128.172.58/32,no-resolve
@@ -945,6 +949,7 @@ IP-CIDR,31.77.149.14/32,no-resolve
 IP-CIDR,34.104.167.84/32,no-resolve
 IP-CIDR,34.97.135.201/32,no-resolve
 IP-CIDR,35.155.132.18/32,no-resolve
+IP-CIDR,35.239.182.31/32,no-resolve
 IP-CIDR,35.77.228.201/32,no-resolve
 IP-CIDR,36.138.222.181/32,no-resolve
 IP-CIDR,36.255.97.206/32,no-resolve
@@ -1006,6 +1011,7 @@ IP-CIDR,47.108.71.104/32,no-resolve
 IP-CIDR,47.116.19.215/32,no-resolve
 IP-CIDR,47.117.59.2/32,no-resolve
 IP-CIDR,47.236.204.56/32,no-resolve
+IP-CIDR,47.237.144.212/32,no-resolve
 IP-CIDR,47.239.76.207/32,no-resolve
 IP-CIDR,47.253.46.171/32,no-resolve
 IP-CIDR,47.82.65.154/32,no-resolve
