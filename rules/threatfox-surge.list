@@ -1,4 +1,4 @@
-# Generated UTC 2026-12-19T19:13:28.080752+00:00
+# Generated UTC 2026-12-19T22:26:00.528623+00:00
 DOMAIN,0water.tattoo
 DOMAIN,1plusx.my
 DOMAIN,201.7.16.225.nip.io
@@ -37,6 +37,7 @@ DOMAIN,al.belok4d.org
 DOMAIN,alafen.com
 DOMAIN,alchsp.xyz
 DOMAIN,alveronixet.website
+DOMAIN,androidhyina.website
 DOMAIN,ap.bigaslot.org
 DOMAIN,app.warmridge66.today
 DOMAIN,arx5ty.onl
@@ -69,6 +70,7 @@ DOMAIN,betsport77.net
 DOMAIN,bettambak.org
 DOMAIN,betung4d.org
 DOMAIN,betwings88.net
+DOMAIN,bidortiregi.website
 DOMAIN,big5loto.org
 DOMAIN,bigaslot.org
 DOMAIN,bikhoki.cc
@@ -210,6 +212,7 @@ DOMAIN,i.msbet.org
 DOMAIN,i.orkay.org
 DOMAIN,i1-city.club
 DOMAIN,ih.beton889.org
+DOMAIN,infectedslursjoin.st
 DOMAIN,infectedslursrep.st
 DOMAIN,ink-shelter.com
 DOMAIN,isj.betjek42.net
@@ -484,6 +487,7 @@ DOMAIN,xknxw.cc
 DOMAIN,xl.biksports78.org
 DOMAIN,xq.bettambak.org
 DOMAIN,xtwrr7fepxycibq2tvlt3gmiavrswx4vahdkxp4rt4j4xkh2uhc5r6ad.onion
+DOMAIN,xuecuan.com
 DOMAIN,xw.mlb8.org
 DOMAIN,xyzandthehomebois.com
 DOMAIN,y.betung4d.org
@@ -666,7 +670,6 @@ IP-CIDR,152.136.30.242/32,no-resolve
 IP-CIDR,152.175.230.187/32,no-resolve
 IP-CIDR,152.32.157.35/32,no-resolve
 IP-CIDR,152.42.182.175/32,no-resolve
-IP-CIDR,153.75.244.89/32,no-resolve
 IP-CIDR,153.75.91.5/32,no-resolve
 IP-CIDR,154.197.69.131/32,no-resolve
 IP-CIDR,154.197.69.21/32,no-resolve
@@ -754,7 +757,6 @@ IP-CIDR,185.205.211.247/32,no-resolve
 IP-CIDR,185.205.211.248/32,no-resolve
 IP-CIDR,185.241.7.190/32,no-resolve
 IP-CIDR,185.244.149.190/32,no-resolve
-IP-CIDR,185.244.180.105/32,no-resolve
 IP-CIDR,185.244.180.201/32,no-resolve
 IP-CIDR,185.7.214.150/32,no-resolve
 IP-CIDR,185.7.214.176/32,no-resolve
@@ -769,9 +771,7 @@ IP-CIDR,191.124.123.43/32,no-resolve
 IP-CIDR,191.40.41.46/32,no-resolve
 IP-CIDR,191.40.41.8/32,no-resolve
 IP-CIDR,192.162.199.168/32,no-resolve
-IP-CIDR,192.162.199.170/32,no-resolve
 IP-CIDR,192.162.199.184/32,no-resolve
-IP-CIDR,192.162.199.191/32,no-resolve
 IP-CIDR,192.238.186.97/32,no-resolve
 IP-CIDR,192.238.239.141/32,no-resolve
 IP-CIDR,192.238.246.45/32,no-resolve
@@ -798,7 +798,6 @@ IP-CIDR,195.242.119.123/32,no-resolve
 IP-CIDR,195.242.119.41/32,no-resolve
 IP-CIDR,195.88.57.8/32,no-resolve
 IP-CIDR,196.251.102.69/32,no-resolve
-IP-CIDR,196.251.107.146/32,no-resolve
 IP-CIDR,196.251.107.189/32,no-resolve
 IP-CIDR,196.251.121.122/32,no-resolve
 IP-CIDR,198.251.91.148/32,no-resolve
@@ -1085,7 +1084,6 @@ IP-CIDR,62.50.145.242/32,no-resolve
 IP-CIDR,62.50.145.245/32,no-resolve
 IP-CIDR,62.50.145.27/32,no-resolve
 IP-CIDR,62.57.26.194/32,no-resolve
-IP-CIDR,62.60.226.186/32,no-resolve
 IP-CIDR,64.176.164.139/32,no-resolve
 IP-CIDR,64.20.63.98/32,no-resolve
 IP-CIDR,64.227.124.175/32,no-resolve
@@ -1108,7 +1106,6 @@ IP-CIDR,72.56.52.9/32,no-resolve
 IP-CIDR,74.113.234.161/32,no-resolve
 IP-CIDR,74.148.56.37/32,no-resolve
 IP-CIDR,77.232.37.187/32,no-resolve
-IP-CIDR,77.232.38.45/32,no-resolve
 IP-CIDR,77.239.124.139/32,no-resolve
 IP-CIDR,77.239.124.16/32,no-resolve
 IP-CIDR,77.91.86.114/32,no-resolve
