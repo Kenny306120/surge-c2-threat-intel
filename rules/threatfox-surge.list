@@ -1,4 +1,4 @@
-# Generated UTC 2026-12-18T23:48:31.046968+00:00
+# Generated UTC 2026-12-19T03:45:49.155920+00:00
 DOMAIN,0water.tattoo
 DOMAIN,1plusx.my
 DOMAIN,201.7.16.225.nip.io
@@ -153,6 +153,7 @@ DOMAIN,e.mi69.org
 DOMAIN,e.msbet.org
 DOMAIN,e.msf77.org
 DOMAIN,e.new77.org
+DOMAIN,e.orkay.org
 DOMAIN,ea9.betwings88.net
 DOMAIN,egl.betpaus138.org
 DOMAIN,elagonte.info
@@ -162,7 +163,6 @@ DOMAIN,ertdyfiabwggujakd.duckdns.org
 DOMAIN,ex.og55.org
 DOMAIN,exo-api.tf
 DOMAIN,f.md386.org
-DOMAIN,f.mg788.org
 DOMAIN,f.msf77.org
 DOMAIN,f.orkay.org
 DOMAIN,f.otw4d.org
@@ -431,6 +431,7 @@ DOMAIN,u001elastore7kajp3.duckdns.org
 DOMAIN,u001elastore7kajp4.duckdns.org
 DOMAIN,u001elastore7kajp5.duckdns.org
 DOMAIN,u2.betjek42.net
+DOMAIN,u6.binatang88.org
 DOMAIN,ub.betsport77.net
 DOMAIN,ui.betjek42.net
 DOMAIN,uk.bettambak.org
@@ -485,7 +486,6 @@ DOMAIN,xl.biksports78.org
 DOMAIN,xq.bettambak.org
 DOMAIN,xtwrr7fepxycibq2tvlt3gmiavrswx4vahdkxp4rt4j4xkh2uhc5r6ad.onion
 DOMAIN,xw.mlb8.org
-DOMAIN,xz.01562.co
 DOMAIN,y.betung4d.org
 DOMAIN,y.bion189.org
 DOMAIN,y.mg788.org
@@ -511,7 +511,6 @@ DOMAIN,z1.binatang88.org
 DOMAIN,z9a.bestoto.net
 DOMAIN,zaantropicvic.website
 DOMAIN,zc.bento124.net
-DOMAIN,ze.belati188.org
 DOMAIN,ze.bion189.org
 DOMAIN,zp.beribu168.org
 DOMAIN,zp.bigaslot.org
@@ -523,6 +522,7 @@ DOMAIN,zulpine.shop
 IP-CIDR,1.117.77.166/32,no-resolve
 IP-CIDR,1.12.58.223/32,no-resolve
 IP-CIDR,1.14.181.139/32,no-resolve
+IP-CIDR,1.95.124.89/32,no-resolve
 IP-CIDR,100.26.51.30/32,no-resolve
 IP-CIDR,101.108.112.210/32,no-resolve
 IP-CIDR,101.255.107.121/32,no-resolve
@@ -564,7 +564,6 @@ IP-CIDR,103.91.144.190/32,no-resolve
 IP-CIDR,103.97.177.92/32,no-resolve
 IP-CIDR,104.167.241.131/32,no-resolve
 IP-CIDR,104.168.4.206/32,no-resolve
-IP-CIDR,104.238.133.6/32,no-resolve
 IP-CIDR,104.248.147.171/32,no-resolve
 IP-CIDR,104.251.181.244/32,no-resolve
 IP-CIDR,104.64.204.164/32,no-resolve
@@ -586,7 +585,6 @@ IP-CIDR,111.90.143.21/32,no-resolve
 IP-CIDR,112.213.110.225/32,no-resolve
 IP-CIDR,113.249.2.100/32,no-resolve
 IP-CIDR,113.250.188.15/32,no-resolve
-IP-CIDR,113.30.149.88/32,no-resolve
 IP-CIDR,114.215.184.158/32,no-resolve
 IP-CIDR,114.215.202.179/32,no-resolve
 IP-CIDR,114.55.194.113/32,no-resolve
@@ -605,6 +603,7 @@ IP-CIDR,124.220.70.167/32,no-resolve
 IP-CIDR,124.222.123.141/32,no-resolve
 IP-CIDR,124.222.73.132/32,no-resolve
 IP-CIDR,124.71.202.47/32,no-resolve
+IP-CIDR,129.146.247.198/32,no-resolve
 IP-CIDR,129.204.47.139/32,no-resolve
 IP-CIDR,13.140.70.69/32,no-resolve
 IP-CIDR,13.141.18.221/32,no-resolve
@@ -712,7 +711,6 @@ IP-CIDR,167.233.62.161/32,no-resolve
 IP-CIDR,167.99.220.84/32,no-resolve
 IP-CIDR,168.138.147.21/32,no-resolve
 IP-CIDR,168.144.121.91/32,no-resolve
-IP-CIDR,168.144.149.168/32,no-resolve
 IP-CIDR,170.205.52.119/32,no-resolve
 IP-CIDR,170.205.52.155/32,no-resolve
 IP-CIDR,172.104.129.206/32,no-resolve
@@ -766,7 +764,6 @@ IP-CIDR,185.205.211.234/32,no-resolve
 IP-CIDR,185.205.211.244/32,no-resolve
 IP-CIDR,185.205.211.247/32,no-resolve
 IP-CIDR,185.205.211.248/32,no-resolve
-IP-CIDR,185.208.156.144/32,no-resolve
 IP-CIDR,185.241.7.190/32,no-resolve
 IP-CIDR,185.244.149.190/32,no-resolve
 IP-CIDR,185.244.180.105/32,no-resolve
@@ -818,6 +815,7 @@ IP-CIDR,196.251.107.146/32,no-resolve
 IP-CIDR,196.251.107.189/32,no-resolve
 IP-CIDR,196.251.121.122/32,no-resolve
 IP-CIDR,198.251.91.148/32,no-resolve
+IP-CIDR,2.26.145.136/32,no-resolve
 IP-CIDR,2.26.252.218/32,no-resolve
 IP-CIDR,2.27.248.19/32,no-resolve
 IP-CIDR,2.27.4.118/32,no-resolve
@@ -930,7 +928,6 @@ IP-CIDR,45.192.105.137/32,no-resolve
 IP-CIDR,45.192.105.230/32,no-resolve
 IP-CIDR,45.192.106.9/32,no-resolve
 IP-CIDR,45.192.12.116/32,no-resolve
-IP-CIDR,45.194.92.120/32,no-resolve
 IP-CIDR,45.195.197.233/32,no-resolve
 IP-CIDR,45.198.224.76/32,no-resolve
 IP-CIDR,45.203.216.163/32,no-resolve
@@ -1030,6 +1027,7 @@ IP-CIDR,46.151.182.68/32,no-resolve
 IP-CIDR,46.151.182.75/32,no-resolve
 IP-CIDR,46.151.182.76/32,no-resolve
 IP-CIDR,46.151.182.80/32,no-resolve
+IP-CIDR,46.19.143.115/32,no-resolve
 IP-CIDR,46.243.3.117/32,no-resolve
 IP-CIDR,46.246.97.168/32,no-resolve
 IP-CIDR,47.108.227.122/32,no-resolve
@@ -1111,7 +1109,7 @@ IP-CIDR,62.50.145.245/32,no-resolve
 IP-CIDR,62.50.145.27/32,no-resolve
 IP-CIDR,62.57.26.194/32,no-resolve
 IP-CIDR,62.60.226.186/32,no-resolve
-IP-CIDR,62.60.226.97/32,no-resolve
+IP-CIDR,64.176.164.139/32,no-resolve
 IP-CIDR,64.20.63.98/32,no-resolve
 IP-CIDR,64.225.108.153/32,no-resolve
 IP-CIDR,64.235.37.59/32,no-resolve
@@ -1144,7 +1142,6 @@ IP-CIDR,78.128.113.98/32,no-resolve
 IP-CIDR,78.17.25.51/32,no-resolve
 IP-CIDR,79.110.49.70/32,no-resolve
 IP-CIDR,8.134.167.76/32,no-resolve
-IP-CIDR,8.148.20.113/32,no-resolve
 IP-CIDR,8.148.27.183/32,no-resolve
 IP-CIDR,8.160.179.57/32,no-resolve
 IP-CIDR,8.163.109.106/32,no-resolve
@@ -1196,7 +1193,6 @@ IP-CIDR,85.82.72.15/32,no-resolve
 IP-CIDR,87.121.52.171/32,no-resolve
 IP-CIDR,87.182.35.179/32,no-resolve
 IP-CIDR,87.83.64.23/32,no-resolve
-IP-CIDR,89.19.221.23/32,no-resolve
 IP-CIDR,91.108.249.126/32,no-resolve
 IP-CIDR,91.142.77.227/32,no-resolve
 IP-CIDR,91.142.79.38/32,no-resolve
