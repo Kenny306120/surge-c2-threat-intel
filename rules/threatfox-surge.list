@@ -1,4 +1,4 @@
-# Generated UTC 2026-12-20T13:01:15.774741+00:00
+# Generated UTC 2026-12-20T17:53:27.672250+00:00
 DOMAIN,0water.tattoo
 DOMAIN,1plusx.my
 DOMAIN,201.7.16.225.nip.io
@@ -38,6 +38,8 @@ DOMAIN,alchsp.xyz
 DOMAIN,alveronixet.website
 DOMAIN,androidhyina.website
 DOMAIN,ap.bigaslot.org
+DOMAIN,api-cdn.net
+DOMAIN,api.telemetry-edge.net
 DOMAIN,app.warmridge66.today
 DOMAIN,arx5ty.onl
 DOMAIN,as.beng303.org
@@ -93,6 +95,7 @@ DOMAIN,c.osw88.org
 DOMAIN,c2.amadey.example
 DOMAIN,c2.lumma.example
 DOMAIN,c2.taunahi.sbs
+DOMAIN,c2.telemetry-edge.net
 DOMAIN,c2n.betslot2.org
 DOMAIN,c4.bets808.org
 DOMAIN,c5.betsport77.net
@@ -134,6 +137,7 @@ DOMAIN,e.msf77.org
 DOMAIN,e.new77.org
 DOMAIN,e.orkay.org
 DOMAIN,ea9.betwings88.net
+DOMAIN,edge.api-cdn.net
 DOMAIN,egl.betpaus138.org
 DOMAIN,em.binatang88.org
 DOMAIN,emac-node10.inapi.click
@@ -202,7 +206,6 @@ DOMAIN,it.beng303.org
 DOMAIN,ivahook.online
 DOMAIN,j.mio68.org
 DOMAIN,j.mnd58.org
-DOMAIN,j5.belok4d.org
 DOMAIN,j6.betpaus138.org
 DOMAIN,jagopecah77.org
 DOMAIN,jf.benteng238.org
@@ -220,6 +223,7 @@ DOMAIN,kismenow.com
 DOMAIN,kk567gefge777.com
 DOMAIN,ko.bentol76.org
 DOMAIN,kolsie.cc
+DOMAIN,ks.telemetry-edge.net
 DOMAIN,kw.biksports78.org
 DOMAIN,ky.bigaslot.org
 DOMAIN,l.bento124.net
@@ -340,6 +344,7 @@ DOMAIN,q8.bentol76.org
 DOMAIN,q9.benkel69.com
 DOMAIN,qa.berlian989.org
 DOMAIN,qg.mlb8.org
+DOMAIN,qh.bogelitos.org
 DOMAIN,qi.beton889.org
 DOMAIN,qm.berlian988.org
 DOMAIN,qm.bigaslot.org
@@ -354,6 +359,7 @@ DOMAIN,r6.betsport77.net
 DOMAIN,rat.rat2026.best
 DOMAIN,register.nflxso.ca
 DOMAIN,report.mapleworks.website
+DOMAIN,res.api-cdn.net
 DOMAIN,resolve.health-run.wiki
 DOMAIN,rf.benteng238.org
 DOMAIN,romulti.app
@@ -377,8 +383,10 @@ DOMAIN,siaqe.cc
 DOMAIN,sjdahw.cc
 DOMAIN,smtp.yandex.com
 DOMAIN,so.bets808.org
+DOMAIN,sso.telemetry-edge.net
 DOMAIN,status.hubnest.work
 DOMAIN,su.biksports78.org
+DOMAIN,sw.api-cdn.net
 DOMAIN,syslinux365.xyz
 DOMAIN,t.binor138.org
 DOMAIN,t.m-kosche.com
@@ -387,6 +395,7 @@ DOMAIN,t.msf77.org
 DOMAIN,t0.bikhoki.cc
 DOMAIN,t1.ghost-relay.net
 DOMAIN,t4.betpaus138.org
+DOMAIN,telemetry-edge.net
 DOMAIN,terminal4.veeblehosting.com
 DOMAIN,thetromalwinner.top
 DOMAIN,tibow.cc
@@ -431,6 +440,7 @@ DOMAIN,vcc-redistributable.help
 DOMAIN,vejd.hn
 DOMAIN,vh.big5loto.org
 DOMAIN,vj.og55.org
+DOMAIN,vk.api-cdn.net
 DOMAIN,vn.bigaslot.org
 DOMAIN,vncheater.com
 DOMAIN,vw.betjek42.net
@@ -439,7 +449,6 @@ DOMAIN,w.mnd58.org
 DOMAIN,w.osw88.org
 DOMAIN,w5.betpaus138.org
 DOMAIN,w6.beta180.org
-DOMAIN,wc.mi69.org
 DOMAIN,webmail.99pancakes.in
 DOMAIN,webmail.gvictery.com
 DOMAIN,weegrwgrgwe.online
@@ -457,6 +466,7 @@ DOMAIN,wv.og55.org
 DOMAIN,www.new-tracking.top
 DOMAIN,wy.og55.org
 DOMAIN,x.bilik4dlogin.org
+DOMAIN,x.telemetry-edge.net
 DOMAIN,x4t.beta180.org
 DOMAIN,x5.mlb8.org
 DOMAIN,xf.biksports78.org
@@ -536,7 +546,6 @@ IP-CIDR,103.149.87.82/32,no-resolve
 IP-CIDR,103.160.59.132/32,no-resolve
 IP-CIDR,103.163.214.195/32,no-resolve
 IP-CIDR,103.163.214.201/32,no-resolve
-IP-CIDR,103.163.214.251/32,no-resolve
 IP-CIDR,103.170.217.184/32,no-resolve
 IP-CIDR,103.20.192.93/32,no-resolve
 IP-CIDR,103.20.192.94/32,no-resolve
@@ -562,8 +571,6 @@ IP-CIDR,107.174.131.121/32,no-resolve
 IP-CIDR,108.165.155.78/32,no-resolve
 IP-CIDR,109.176.202.216/32,no-resolve
 IP-CIDR,109.230.236.222/32,no-resolve
-IP-CIDR,109.237.99.43/32,no-resolve
-IP-CIDR,109.237.99.72/32,no-resolve
 IP-CIDR,109.238.87.52/32,no-resolve
 IP-CIDR,111.170.148.134/32,no-resolve
 IP-CIDR,111.173.119.60/32,no-resolve
@@ -580,6 +587,7 @@ IP-CIDR,115.29.234.105/32,no-resolve
 IP-CIDR,115.89.98.244/32,no-resolve
 IP-CIDR,116.205.182.176/32,no-resolve
 IP-CIDR,116.62.66.78/32,no-resolve
+IP-CIDR,117.72.72.254/32,no-resolve
 IP-CIDR,118.107.43.133/32,no-resolve
 IP-CIDR,118.107.9.207/32,no-resolve
 IP-CIDR,120.77.24.20/32,no-resolve
@@ -667,6 +675,7 @@ IP-CIDR,156.229.120.94/32,no-resolve
 IP-CIDR,156.234.168.243/32,no-resolve
 IP-CIDR,156.238.123.83/32,no-resolve
 IP-CIDR,156.239.47.134/32,no-resolve
+IP-CIDR,158.220.96.15/32,no-resolve
 IP-CIDR,159.65.113.201/32,no-resolve
 IP-CIDR,159.65.119.51/32,no-resolve
 IP-CIDR,16.176.227.173/32,no-resolve
@@ -738,15 +747,16 @@ IP-CIDR,185.244.149.190/32,no-resolve
 IP-CIDR,185.244.180.201/32,no-resolve
 IP-CIDR,185.7.214.150/32,no-resolve
 IP-CIDR,185.7.214.176/32,no-resolve
+IP-CIDR,185.81.157.19/32,no-resolve
 IP-CIDR,185.81.96.104/32,no-resolve
 IP-CIDR,185.95.159.32/32,no-resolve
+IP-CIDR,185.99.135.86/32,no-resolve
 IP-CIDR,186.240.201.61/32,no-resolve
 IP-CIDR,187.53.90.172/32,no-resolve
 IP-CIDR,187.77.102.183/32,no-resolve
 IP-CIDR,188.120.233.104/32,no-resolve
 IP-CIDR,188.137.239.58/32,no-resolve
 IP-CIDR,190.123.46.208/32,no-resolve
-IP-CIDR,191.40.41.8/32,no-resolve
 IP-CIDR,192.162.199.168/32,no-resolve
 IP-CIDR,192.238.186.97/32,no-resolve
 IP-CIDR,192.238.239.141/32,no-resolve
@@ -779,6 +789,7 @@ IP-CIDR,198.251.91.148/32,no-resolve
 IP-CIDR,2.26.145.136/32,no-resolve
 IP-CIDR,2.26.252.218/32,no-resolve
 IP-CIDR,2.27.248.19/32,no-resolve
+IP-CIDR,2.27.249.187/32,no-resolve
 IP-CIDR,2.27.4.118/32,no-resolve
 IP-CIDR,2.28.40.219/32,no-resolve
 IP-CIDR,2.56.122.244/32,no-resolve
@@ -845,7 +856,6 @@ IP-CIDR,38.76.202.114/32,no-resolve
 IP-CIDR,38.76.210.85/32,no-resolve
 IP-CIDR,39.105.40.240/32,no-resolve
 IP-CIDR,40.160.155.124/32,no-resolve
-IP-CIDR,41.232.129.223/32,no-resolve
 IP-CIDR,43.103.2.162/32,no-resolve
 IP-CIDR,43.106.71.180/32,no-resolve
 IP-CIDR,43.108.100.62/32,no-resolve
@@ -1131,6 +1141,7 @@ IP-CIDR,85.11.167.100/32,no-resolve
 IP-CIDR,85.11.167.203/32,no-resolve
 IP-CIDR,85.122.129.80/32,no-resolve
 IP-CIDR,85.155.15.116/32,no-resolve
+IP-CIDR,85.189.45.191/32,no-resolve
 IP-CIDR,85.193.69.192/32,no-resolve
 IP-CIDR,85.193.69.254/32,no-resolve
 IP-CIDR,85.82.72.15/32,no-resolve
