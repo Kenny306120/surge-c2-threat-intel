@@ -1,4 +1,5 @@
-# Generated UTC 2026-12-25T23:07:30.363087+00:00
+# Generated UTC 2026-12-26T03:14:13.477748+00:00
+DOMAIN,010llx.duckdns.org
 DOMAIN,04167bf2.excelzhinan.com
 DOMAIN,04167bf2.officezhinan.com
 DOMAIN,104-105-201-89.sslip.io
@@ -30,6 +31,7 @@ DOMAIN,api-cdn.net
 DOMAIN,api.telemetry-edge.net
 DOMAIN,as.bosjoko188.org
 DOMAIN,aspen-58.com
+DOMAIN,auth-v2.playsharp.io
 DOMAIN,avolize-sypengenering.mom
 DOMAIN,aw.bolajoy.net
 DOMAIN,ax6.bogelitos.org
@@ -76,6 +78,7 @@ DOMAIN,bosmpire.org
 DOMAIN,bosparty.org
 DOMAIN,bossmajong.com
 DOMAIN,bosspg.net
+DOMAIN,boyabet.net
 DOMAIN,bulky1.wiki
 DOMAIN,burt-drop.mom
 DOMAIN,bwer5t6kl.getenjoyment.net
@@ -116,7 +119,6 @@ DOMAIN,dogwofwof.st
 DOMAIN,dpd.bos177.net
 DOMAIN,dsbgsdlkfg.rest
 DOMAIN,dx.boro178.org
-DOMAIN,e.orkay.org
 DOMAIN,e.pen66.org
 DOMAIN,e.pp124.org
 DOMAIN,edge.api-cdn.net
@@ -155,13 +157,13 @@ DOMAIN,gs.pr1m.org
 DOMAIN,gvz.bolataruhan.org
 DOMAIN,gw.bonusrp.net
 DOMAIN,h.bonazaslot88.com
-DOMAIN,h.orkay.org
 DOMAIN,h.pvv77.org
 DOMAIN,h76rvgwr.free.tryportwarp.cc
 DOMAIN,h8.bossmajong.com
 DOMAIN,healthpulse-cdn.shop
 DOMAIN,hk.bosmpire.org
 DOMAIN,hr7.bossmajong.com
+DOMAIN,hrbgc3u52.silverlakewatch.net
 DOMAIN,ht.bos177.net
 DOMAIN,hurtyr.cc
 DOMAIN,hypixelapi.com
@@ -173,6 +175,7 @@ DOMAIN,i3.bonsai7.com
 DOMAIN,ia.bom288.org
 DOMAIN,ihatecats.ch
 DOMAIN,ihatekitty.com
+DOMAIN,imstraight.cv
 DOMAIN,in.pp44.org
 DOMAIN,infectedslursjoin.st
 DOMAIN,instance-n3c7sj-relay.screenconnect.com
@@ -234,6 +237,7 @@ DOMAIN,minecraf-world-register.io.vn
 DOMAIN,ml.bogelitos.org
 DOMAIN,ml.bosmpire.org
 DOMAIN,mrlaya-community.club
+DOMAIN,mu.rk15.net
 DOMAIN,mviwe.cc
 DOMAIN,n.bosmpire.org
 DOMAIN,n.pen66.org
@@ -244,6 +248,7 @@ DOMAIN,nd3nwj2pi5loddkmiq6fc5b22vjzwzfhguilb6wigcbxjvqqw4est2ad.onion
 DOMAIN,nfscrb.xyz
 DOMAIN,nh.blctoto.org
 DOMAIN,nn.bosmpire.org
+DOMAIN,noaserver.com
 DOMAIN,nodeprobe-api.shop
 DOMAIN,nv.bosparty.org
 DOMAIN,o.bom288.org
@@ -271,10 +276,13 @@ DOMAIN,pc.bonansa99.com
 DOMAIN,pd.bolafitaslot.org
 DOMAIN,pen66.org
 DOMAIN,ping.pxvndvnwss.top
+DOMAIN,ping.qingynwss.top
 DOMAIN,pip33.org
 DOMAIN,piv55.com
 DOMAIN,piv77.org
 DOMAIN,pj.bonanslot.org
+DOMAIN,playsharp-auth-v2.fly.dev
+DOMAIN,playsharp-server.fly.dev
 DOMAIN,pork-relay.xyz
 DOMAIN,pp124.org
 DOMAIN,pp44.org
@@ -318,6 +326,7 @@ DOMAIN,s.bonsai7.com
 DOMAIN,s.bonsay33.org
 DOMAIN,s7.bonanza-slot.net
 DOMAIN,saem3xyodtsylhcdy3pjsnf3mz6keydy73b7ehyqsadr2gkdmq72rsad.onion
+DOMAIN,se.rk15.net
 DOMAIN,seed2.xyzandthehomebois.com
 DOMAIN,seed3.xyzandthehomebois.com
 DOMAIN,server.vietnam852.com
@@ -354,7 +363,6 @@ DOMAIN,tx2wglfvjo3g5hafvlmjvoc7krlpj66itwhdj5n7sksylzzgtiwuqfad.onion
 DOMAIN,u.pen66.org
 DOMAIN,u.ps666.org
 DOMAIN,u1145.cantdown.su
-DOMAIN,u6.binatang88.org
 DOMAIN,uc.blctoto.org
 DOMAIN,uo.boro178.org
 DOMAIN,up.bor500.org
@@ -370,6 +378,7 @@ DOMAIN,vb.bonbon7.org
 DOMAIN,vio.bonus202.org
 DOMAIN,vk.api-cdn.net
 DOMAIN,vl.bolafitaslot.org
+DOMAIN,vn.boyabet.net
 DOMAIN,vr.bonansa99.com
 DOMAIN,vs.rk15.net
 DOMAIN,w.osw88.org
@@ -425,7 +434,6 @@ DOMAIN,zx2.bolataruhan.org
 DOMAIN,zxcg5tu.onlinewebshop.net
 DOMAIN,zz.pp44.org
 IP-CIDR,1.14.181.139/32,no-resolve
-IP-CIDR,1.95.124.89/32,no-resolve
 IP-CIDR,102.220.162.242/32,no-resolve
 IP-CIDR,103.112.97.249/32,no-resolve
 IP-CIDR,103.146.123.215/32,no-resolve
@@ -469,7 +477,6 @@ IP-CIDR,124.222.185.172/32,no-resolve
 IP-CIDR,124.222.79.201/32,no-resolve
 IP-CIDR,125.208.16.54/32,no-resolve
 IP-CIDR,125.253.114.102/32,no-resolve
-IP-CIDR,129.146.247.198/32,no-resolve
 IP-CIDR,129.80.117.189/32,no-resolve
 IP-CIDR,130.12.181.214/32,no-resolve
 IP-CIDR,130.12.182.78/32,no-resolve
@@ -512,6 +519,7 @@ IP-CIDR,162.248.101.93/32,no-resolve
 IP-CIDR,162.33.178.206/32,no-resolve
 IP-CIDR,163.245.193.211/32,no-resolve
 IP-CIDR,164.92.196.40/32,no-resolve
+IP-CIDR,165.154.205.98/32,no-resolve
 IP-CIDR,167.148.201.196/32,no-resolve
 IP-CIDR,167.17.47.150/32,no-resolve
 IP-CIDR,167.172.86.112/32,no-resolve
@@ -528,6 +536,7 @@ IP-CIDR,176.97.212.100/32,no-resolve
 IP-CIDR,177.202.94.80/32,no-resolve
 IP-CIDR,178.16.55.223/32,no-resolve
 IP-CIDR,178.254.177.155/32,no-resolve
+IP-CIDR,18.228.5.113/32,no-resolve
 IP-CIDR,180.178.32.122/32,no-resolve
 IP-CIDR,185.104.63.87/32,no-resolve
 IP-CIDR,185.173.39.32/32,no-resolve
@@ -589,12 +598,14 @@ IP-CIDR,38.54.63.84/32,no-resolve
 IP-CIDR,38.60.199.103/32,no-resolve
 IP-CIDR,38.76.144.1/32,no-resolve
 IP-CIDR,38.97.40.133/32,no-resolve
+IP-CIDR,39.107.221.6/32,no-resolve
 IP-CIDR,39.97.46.203/32,no-resolve
 IP-CIDR,41.248.198.41/32,no-resolve
 IP-CIDR,41.249.80.87/32,no-resolve
 IP-CIDR,41.251.82.78/32,no-resolve
 IP-CIDR,43.133.248.198/32,no-resolve
 IP-CIDR,43.139.12.29/32,no-resolve
+IP-CIDR,43.143.14.43/32,no-resolve
 IP-CIDR,43.161.250.35/32,no-resolve
 IP-CIDR,43.162.132.71/32,no-resolve
 IP-CIDR,43.166.19.205/32,no-resolve
@@ -610,7 +621,6 @@ IP-CIDR,45.225.135.185/32,no-resolve
 IP-CIDR,45.9.156.209/32,no-resolve
 IP-CIDR,45.94.31.204/32,no-resolve
 IP-CIDR,46.19.140.50/32,no-resolve
-IP-CIDR,46.19.143.115/32,no-resolve
 IP-CIDR,46.21.245.110/32,no-resolve
 IP-CIDR,46.247.109.122/32,no-resolve
 IP-CIDR,46.4.10.34/32,no-resolve
@@ -631,7 +641,6 @@ IP-CIDR,58.87.65.43/32,no-resolve
 IP-CIDR,60.217.24.71/32,no-resolve
 IP-CIDR,62.60.226.44/32,no-resolve
 IP-CIDR,64.118.134.149/32,no-resolve
-IP-CIDR,64.176.164.139/32,no-resolve
 IP-CIDR,64.188.62.110/32,no-resolve
 IP-CIDR,64.226.113.220/32,no-resolve
 IP-CIDR,64.227.124.175/32,no-resolve
