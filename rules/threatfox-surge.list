@@ -1,4 +1,4 @@
-# Generated UTC 2026-12-27T13:48:19.806610+00:00
+# Generated UTC 2026-12-27T18:41:39.946096+00:00
 DOMAIN,010llx.duckdns.org
 DOMAIN,04167bf2.excelzhinan.com
 DOMAIN,04167bf2.officezhinan.com
@@ -478,6 +478,7 @@ DOMAIN,dogwofwof.st
 DOMAIN,dpanel.dz3.cc
 DOMAIN,dpd.bos177.net
 DOMAIN,dsbgsdlkfg.rest
+DOMAIN,du.brobet177.org
 DOMAIN,dx.boro178.org
 DOMAIN,e.pen66.org
 DOMAIN,e.pp124.org
@@ -611,6 +612,7 @@ DOMAIN,lj.boladiskon.org
 DOMAIN,lj.bolafitaslot.org
 DOMAIN,llmi.top
 DOMAIN,lokiclow.duckdns.org
+DOMAIN,lpcu.plljszadl.com
 DOMAIN,lpnyhoi7bmldbtg5ghd7ontdtcmhvp3i3i5tzisnpqdhjlhfnkb7hqad.onion
 DOMAIN,lx.bosspg.net
 DOMAIN,lz.bosjoki.org
@@ -716,6 +718,7 @@ DOMAIN,playsharp-server.fly.dev
 DOMAIN,pluviazo.pro
 DOMAIN,pop3.ileshua.com
 DOMAIN,popis2021.duckdns.org
+DOMAIN,popularcommunitypic.com
 DOMAIN,pork-relay.xyz
 DOMAIN,powerproducts.com
 DOMAIN,pp124.org
@@ -742,7 +745,6 @@ DOMAIN,q.piv77.org
 DOMAIN,q6.hoyhy.vip
 DOMAIN,q6r.bonazaslot88.com
 DOMAIN,qe.boomingbet88.org
-DOMAIN,qh.bogelitos.org
 DOMAIN,qh.bolafitaslot.org
 DOMAIN,qi.bongsay33.org
 DOMAIN,qm.bonanslot.org
@@ -847,6 +849,7 @@ DOMAIN,tletnaa.com
 DOMAIN,to.bonanza-slot.net
 DOMAIN,tomato-city.club
 DOMAIN,tools.cyberdefforge.com
+DOMAIN,topdiscountonline.com
 DOMAIN,townhouseagent.org
 DOMAIN,tr-artex-a.devbyte.ir
 DOMAIN,tranospt.1k0.im
@@ -880,6 +883,7 @@ DOMAIN,vio.bonus202.org
 DOMAIN,vl.bolafitaslot.org
 DOMAIN,vm786887376.vipsite.in
 DOMAIN,vn.boyabet.net
+DOMAIN,voidrat.st
 DOMAIN,vpn.leshuatech.com
 DOMAIN,vps-23a80644.my-advin.com
 DOMAIN,vps-a63871ab.my-advin.com
@@ -951,6 +955,8 @@ DOMAIN,y0.bom288.org
 DOMAIN,y9.bongsai7.org
 DOMAIN,yayivanguard.ink
 DOMAIN,yn.bolajoy.net
+DOMAIN,youmustviewitnow.com
+DOMAIN,yourworknewspapper.com
 DOMAIN,z.bongsay33.org
 DOMAIN,z.boomingbet88.org
 DOMAIN,z.pen66.org
@@ -1079,11 +1085,11 @@ IP-CIDR,154.89.194.77/32,no-resolve
 IP-CIDR,155.138.141.123/32,no-resolve
 IP-CIDR,156.238.235.115/32,no-resolve
 IP-CIDR,156.239.47.80/32,no-resolve
+IP-CIDR,156.247.40.141/32,no-resolve
 IP-CIDR,156.251.11.123/32,no-resolve
 IP-CIDR,156.9.116.93/32,no-resolve
 IP-CIDR,157.230.26.123/32,no-resolve
 IP-CIDR,157.66.56.97/32,no-resolve
-IP-CIDR,158.220.96.15/32,no-resolve
 IP-CIDR,159.195.236.115/32,no-resolve
 IP-CIDR,159.223.61.247/32,no-resolve
 IP-CIDR,160.202.114.76/32,no-resolve
@@ -1111,7 +1117,6 @@ IP-CIDR,173.231.191.20/32,no-resolve
 IP-CIDR,173.249.60.185/32,no-resolve
 IP-CIDR,175.178.26.180/32,no-resolve
 IP-CIDR,176.97.118.95/32,no-resolve
-IP-CIDR,176.97.212.100/32,no-resolve
 IP-CIDR,176.97.212.46/32,no-resolve
 IP-CIDR,177.7.63.137/32,no-resolve
 IP-CIDR,178.16.55.223/32,no-resolve
@@ -1139,7 +1144,6 @@ IP-CIDR,185.252.134.49/32,no-resolve
 IP-CIDR,185.33.87.31/32,no-resolve
 IP-CIDR,185.7.214.154/32,no-resolve
 IP-CIDR,185.8.107.157/32,no-resolve
-IP-CIDR,185.81.157.19/32,no-resolve
 IP-CIDR,186.169.50.71/32,no-resolve
 IP-CIDR,186.241.66.143/32,no-resolve
 IP-CIDR,186.241.80.20/32,no-resolve
@@ -1187,7 +1191,9 @@ IP-CIDR,193.27.14.232/32,no-resolve
 IP-CIDR,194.135.80.37/32,no-resolve
 IP-CIDR,195.200.7.32/32,no-resolve
 IP-CIDR,195.242.118.59/32,no-resolve
+IP-CIDR,196.251.102.168/32,no-resolve
 IP-CIDR,196.251.107.253/32,no-resolve
+IP-CIDR,196.251.107.255/32,no-resolve
 IP-CIDR,198.13.44.91/32,no-resolve
 IP-CIDR,198.244.143.183/32,no-resolve
 IP-CIDR,198.34.97.41/32,no-resolve
@@ -1197,7 +1203,6 @@ IP-CIDR,2.24.151.83/32,no-resolve
 IP-CIDR,2.25.120.253/32,no-resolve
 IP-CIDR,2.25.82.253/32,no-resolve
 IP-CIDR,2.26.197.33/32,no-resolve
-IP-CIDR,2.27.249.187/32,no-resolve
 IP-CIDR,20.2.97.166/32,no-resolve
 IP-CIDR,200.141.8.71/32,no-resolve
 IP-CIDR,200.234.113.36/32,no-resolve
@@ -1220,6 +1225,7 @@ IP-CIDR,212.52.0.9/32,no-resolve
 IP-CIDR,213.177.179.173/32,no-resolve
 IP-CIDR,216.128.174.106/32,no-resolve
 IP-CIDR,216.144.233.21/32,no-resolve
+IP-CIDR,216.203.20.219/32,no-resolve
 IP-CIDR,216.236.58.16/32,no-resolve
 IP-CIDR,23.140.4.206/32,no-resolve
 IP-CIDR,23.140.4.66/32,no-resolve
@@ -1243,8 +1249,10 @@ IP-CIDR,39.106.146.218/32,no-resolve
 IP-CIDR,39.107.221.6/32,no-resolve
 IP-CIDR,39.97.46.203/32,no-resolve
 IP-CIDR,4.222.217.13/32,no-resolve
+IP-CIDR,41.248.167.223/32,no-resolve
 IP-CIDR,41.248.198.41/32,no-resolve
 IP-CIDR,41.249.80.87/32,no-resolve
+IP-CIDR,41.250.239.6/32,no-resolve
 IP-CIDR,41.251.82.78/32,no-resolve
 IP-CIDR,43.106.59.103/32,no-resolve
 IP-CIDR,43.106.67.190/32,no-resolve
@@ -1437,6 +1445,7 @@ IP-CIDR,85.193.68.119/32,no-resolve
 IP-CIDR,85.208.158.200/32,no-resolve
 IP-CIDR,85.208.213.248/32,no-resolve
 IP-CIDR,87.58.199.109/32,no-resolve
+IP-CIDR,87.76.153.38/32,no-resolve
 IP-CIDR,88.216.44.63/32,no-resolve
 IP-CIDR,89.106.76.165/32,no-resolve
 IP-CIDR,89.39.66.235/32,no-resolve
